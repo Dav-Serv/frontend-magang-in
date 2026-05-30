@@ -21,7 +21,7 @@ interface MitraProfile {
 }
 
 export function MitraProfilPage() {
-  const { user } = useAuth();
+  useAuth(); // ensure auth context is initialized
   const [profile, setProfile] = useState<MitraProfile | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [isEditing, setIsEditing] = useState(false);

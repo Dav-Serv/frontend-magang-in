@@ -19,6 +19,7 @@ export interface AuthResponse {
   role: string
   profileImage: string | null
   token: string
+  hasCompletedOnboarding?: boolean
 }
 
 // ============ SKILLS ============

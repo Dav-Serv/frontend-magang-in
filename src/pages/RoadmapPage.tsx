@@ -70,7 +70,8 @@ export function RoadmapPage() {
     .sort((a, b) => b.score - a.score);
 
   // Get unique roadmap URLs from match results
-  const matchRoadmapUrls = [...new Set(matchResults.map(m => m.roadmap_url).filter(Boolean))];
+  const _matchRoadmapUrls = [...new Set(matchResults.map(m => m.roadmap_url).filter(Boolean))];
+  void _matchRoadmapUrls;
 
   return (
     <div className={styles.container}>

@@ -63,8 +63,7 @@ export function AdminUserPage() {
   const [users, setUsers] = useState<AdminUser[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [activeTab, setActiveTab] = useState('Semua');
-  const [editingUser, setEditingUser] = useState<AdminUser | null>(null);
-  const [editRole, setEditRole] = useState('');
+  const [, setEditingUser] = useState<AdminUser | null>(null);
 
   const fetchUsers = async () => {
     setIsLoading(true);
